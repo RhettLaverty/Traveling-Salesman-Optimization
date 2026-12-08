@@ -2,7 +2,7 @@
 
 **13,509 cities · Python · Iterated local search · Operations research**
 
-A heuristic optimization project developed for ISEN 320 at Texas A&M University. The objective is to construct a short closed tour through every city in the `usa13509.tsp` dataset, visiting each city exactly once before returning to the starting city.
+A heuristic optimization project developed for ISEN coding competition at Texas A&M University. The objective is to construct a short closed tour through every city in the `usa13509.tsp` dataset, visiting each city exactly once before returning to the starting city.
 
 The solver combines randomized construction, spatially restricted local search, route perturbations, and simulated-annealing-style acceptance. The optimization engine uses only the Python standard library, without a prebuilt TSP solver.
 
