@@ -1,5 +1,5 @@
 """
-ISEN 320 TSP heuristic for usa13509.tsp
+TSP heuristic for usa13509.tsp
 
 Extreme version focused on pushing route quality:
 - Resumes from best_route.txt automatically, so every run keeps improving prior work.
@@ -9,12 +9,6 @@ Extreme version focused on pushing route quality:
   route polishing from the previous best.
 - Uses only Python standard-library imports. No outside TSP/optimization libraries.
 
-AI citation for report: This Python implementation was developed/revised with
-assistance from OpenAI ChatGPT (GPT-5.5 Thinking). AI assistance was used for
-program structure, TSPLIB parsing, randomized construction, 2-opt/3-opt-style
-improvement, resume-from-best logic, perturbations, progress logging, and output
-handling. The submitted code directly implements the heuristic and does not call
-any prebuilt TSP solver or optimization library.
 """
 
 from __future__ import annotations
