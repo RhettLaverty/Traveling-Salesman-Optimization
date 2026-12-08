@@ -65,7 +65,7 @@ The optimization techniques demonstrated in this project have applications in:
 
 ## Execution
 
-The main optimization program is contained in `320.py`. The program requires the corresponding city-coordinate dataset.
+The main optimization program is contained in `320.py`. The program requires the corresponding city-coordinate dataset `usa13509.tsp`.
 
 ## Future Improvements
 
