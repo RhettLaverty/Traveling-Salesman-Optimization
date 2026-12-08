@@ -1,0 +1,6 @@
+Best distance: 21567633.926
+Best seed: 14002
+Elapsed seconds: 13217.8
+Note: resume-kick
+Route file: best_route.txt
+Heuristic: randomized starts + resume + candidate 2-opt + mixed kicks + optional 3-opt polish
